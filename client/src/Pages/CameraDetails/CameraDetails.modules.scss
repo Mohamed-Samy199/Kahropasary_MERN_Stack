@@ -1,0 +1,66 @@
+@import "../../index.scss";
+
+.camera-details{
+    //background: url(../../Components/Assets/bg.webp) repeat;    
+    .col-md-6{
+        transform: translateY(10%);
+        .img-details{
+            border: 30px solid #262c30;
+            border-radius: 5px;
+        }
+        .cam-name{
+            color: $black;
+        }
+        .box-details{
+            //transform: translateY(20%);
+            h4{
+                color: $black2;
+            }
+        }
+        .skill-box {
+            width: 100%;
+            margin: 25px 0;
+        }
+    
+        .skill-box .title {
+            display: block;
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            width: 54px;
+        }
+    
+        .skill-box .skill-bar {
+            height: 14px;
+            width: 100%;
+            border-radius: 4px;
+            margin-top: 6px;
+            background: rgba(0, 0, 0, 0.1);
+        }
+    
+        .skill-box .skill-per {
+            position: relative;
+            display: block;
+            height: 100%;
+            width: 95%;
+            border-radius: 4px;
+            background: $orang;
+            animation: progress 0.4s ease-in-out forwards;
+            opacity: 0;
+        }
+    
+    
+        @keyframes progress {
+            0% {
+                width: 0;
+                opacity: 1;
+            }
+    
+            100% {
+                opacity: 1;
+            }
+        }
+    
+    }
+    
+}
